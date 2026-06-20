@@ -1,0 +1,237 @@
+
+.pc-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all 0.25s ease;
+  position: relative;
+}
+
+.pc-card:hover {
+  transform: translateY(-8px);
+  border-color: #dbeafe;
+  box-shadow: 0 18px 40px rgba(37, 99, 235, 0.15);
+}
+
+
+.pc-image-link {
+  position: relative;
+  padding: 16px;
+  background: linear-gradient(180deg, #f9fafb, #ffffff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pc-image-link img {
+  height: 180px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.pc-card:hover .pc-image-link img {
+  transform: scale(1.08);
+}
+
+
+.pc-discount-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+
+.pc-discount-badge.common {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  box-shadow: 0 6px 12px rgba(245, 158, 11, 0.25);
+}
+
+
+.pc-discount-badge.personal {
+  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+  box-shadow: 0 6px 12px rgba(139, 92, 246, 0.25);
+}
+
+
+.pc-discount-badge.admin {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  box-shadow: 0 6px 12px rgba(239, 68, 68, 0.25);
+}
+
+
+.pc-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 12px 14px;
+}
+
+
+.pc-name {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 6px;
+  text-decoration: none;
+
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.pc-name:hover {
+  color: #2563eb;
+}
+
+
+.pc-price {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.pc-current-price {
+  font-size: 16px;
+  font-weight: 700;
+  color: #ef4444;
+}
+
+
+.pc-current-price.common-price {
+  color: #f59e0b;
+}
+
+
+.pc-current-price.personal-price {
+  color: #8b5cf6;
+}
+
+.pc-old-price {
+  font-size: 12.5px;
+  color: #9ca3af;
+  text-decoration: line-through;
+}
+
+
+.pc-meta {
+  margin-bottom: 10px;
+}
+
+.pc-meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pc-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.pc-star-filled {
+  color: #f59e0b;
+  fill: #f59e0b;
+  font-size: 13px;
+}
+
+.pc-rating-score {
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.pc-stock {
+  font-size: 12.5px;
+  font-weight: 500;
+}
+
+.pc-stock.in {
+  color: #10b981;
+}
+
+.pc-stock.out {
+  color: #ef4444;
+}
+
+
+.pc-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 10px;
+}
+
+
+.pc-btn-compare {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 4px 6px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.pc-btn-compare:hover {
+  border-color: #2563eb;
+  color: #2563eb;
+  background: #eff6ff;
+}
+
+
+.pc-btn-detail {
+  flex: 1;
+  text-align: center;
+  padding: 4px 8px;
+  border-radius: 10px;
+  background: #ef4444;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+.pc-btn-detail:hover {
+  background: #2563eb;
+}
+
+
+@media (max-width: 768px) {
+  .pc-image-link img {
+    height: 160px;
+  }
+}
+
+@media (max-width: 480px) {
+  .pc-image-link img {
+    height: 140px;
+  }
+
+  .pc-current-price {
+    font-size: 14px;
+  }
+
+  .pc-name {
+    font-size: 13.5px;
+  }
+}

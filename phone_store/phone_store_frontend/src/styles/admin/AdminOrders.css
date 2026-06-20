@@ -1,0 +1,196 @@
+
+
+.order-detail-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.order-info-card {
+  background: #f8fafc;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.order-info-card h3 {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #475569;
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 0.4rem;
+}
+
+.order-info-card p {
+  font-size: 0.8rem;
+  color: #1e293b;
+  margin-bottom: 0.4rem;
+  font-weight: 500;
+}
+
+.order-items-section h3,
+.order-status-update h3,
+.status-history h3 {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #475569;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.order-item-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border-radius: 0.6rem;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 0.6rem;
+  background: white;
+  transition: all 0.2s;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.order-item-row:hover {
+  border-color: #cbd5e1;
+  transform: translateX(4px);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.order-item-row img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  border-radius: 0.4rem;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  flex-shrink: 0;
+  padding: 2px;
+}
+
+.order-item-row > div:nth-child(2) { flex: 1; }
+.item-name { font-size: 0.85rem; font-weight: 700; color: #0f172a; margin-bottom: 2px; }
+
+.order-total-row {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0.75rem 0.75rem 0;
+  font-size: 1rem;
+  font-weight: 800;
+  color: #0284c7;
+  border-top: 2px solid #e2e8f0;
+  margin-top: 0.75rem;
+}
+
+
+.order-status-update {
+  background: #f8fafc;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+
+.history-timeline {
+  position: relative;
+  padding-left: 1.5rem;
+  margin-top: 1rem;
+}
+
+.history-item {
+  position: relative;
+  padding-bottom: 1.5rem;
+}
+
+.history-item::before {
+  content: '';
+  position: absolute;
+  left: -1.25rem;
+  top: 12px;
+  bottom: 0;
+  width: 2px;
+  background: #cbd5e1;
+}
+
+.history-item:last-child::before { display: none; }
+
+.history-dot {
+  position: absolute;
+  left: -1.5rem;
+  top: 6px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #0284c7;
+  border: 3px solid white;
+  box-shadow: 0 0 0 2px #bae6fd;
+}
+
+.history-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.history-content strong {
+  color: #0f172a;
+  font-size: 0.85rem;
+}
+
+.history-content span {
+  color: #64748b;
+  font-size: 0.75rem;
+}
+
+
+.adminorders-auto-69 { margin: 4px 0 0 0; font-size: 12px; }
+.adminorders-auto-70 { margin-top: 12px; padding: 12px; background: #fff3e0; border-radius: 8px; border: 1px solid #ffe0b2; color: #e65100; }
+.adminorders-auto-71 { margin: 0 0 8px 0; font-size: 14px; font-weight: 700; display: flex; align-items: center; gap: 6px; }
+.adminorders-auto-72 { margin: 4px 0; font-size: 13px; }
+.adminorders-auto-73 { margin: 4px 0; font-size: 13px; }
+.adminorders-auto-74 { margin: 0 0 6px 0; font-size: 12px; font-weight: 700; color: #e65100; }
+.adminorders-auto-75 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; font-size: 12px; color: #4e342e; }
+.adminorders-auto-76 { display: flex; align-items: center; gap: 4px; }
+.adminorders-auto-77 { padding: 2px 6px; background: #ef6c00; color: #fff; border: none; border-radius: 3px; font-size: 10px; cursor: pointer; font-weight: 600; }
+.adminorders-auto-78 { margin-top: 10px; }
+.adminorders-auto-79 { font-size: 13px; }
+.adminorders-auto-80 { margin-top: 6px; max-width: 360px; border-radius: 6px; overflow: hidden; border: 1px solid #ffe0b2; }
+.adminorders-auto-81 { width: 100%; max-height: 200px; display: block; background: #000; }
+.adminorders-auto-82 { width: 100%; max-height: 200px; object-fit: contain; display: block; background: #fff; }
+.adminorders-auto-83 { margin-top: 20px; padding-top: 20px; border-top: 1px solid #e5e7eb; }
+.adminorders-auto-84 { margin: 0 0 12px 0; font-size: 14px; font-weight: 700; color: #1e293b; display: flex; align-items: center; gap: 6px; }
+.adminorders-auto-85 { display: flex; flex-direction: column; gap: 16px; }
+.adminorders-auto-86 { display: flex; gap: 12px; font-size: 13px; }
+.adminorders-auto-87 { display: flex; flex-direction: column; align-items: center; }
+.adminorders-auto-88 { width: 8px; height: 8px; border-radius: 50%; background: #0284c7; margin-top: 4px; }
+.adminorders-auto-89 { flex: 1; width: 2px; background: #cbd5e1; margin: 4px 0; }
+.adminorders-auto-90 { flex: 1; }
+.adminorders-auto-91 { display: flex; justify-content: space-between; color: #64748b; font-size: 11px; }
+.adminorders-auto-92 { margin-top: 4px; font-weight: 500; color: #1e293b; display: flex; align-items: center; gap: 4px; }
+.adminorders-auto-93 { color: #64748b; }
+.adminorders-auto-94 { color: #64748b; }
+.adminorders-auto-95 { color: #0284c7; }
+.adminorders-auto-96 { margin-top: 4px; padding: 6px 10px; background: #f8fafc; border-radius: 4px; border-left: 3px solid #cbd5e1; font-style: italic; font-size: 12px; color: #475569; display: flex; align-items: center; gap: 6px; }
+.adminorders-auto-97 { flex-shrink: 0; color: #64748b; }
+.adminorders-auto-98 { font-size: 12px; color: #94a3b8; font-style: italic; }
+.adminorders-auto-99 { display: flex; gap: 10px; margin-top: 12px; }
+.adminorders-auto-100 { flex: 1; background-color: #0ea5e9; border-color: #0ea5e9; }
+.adminorders-auto-101 { flex: 1; background-color: #ef4444; border-color: #ef4444; }
+.adminorders-auto-102 { display: flex; gap: 10px; margin-top: 12px; }
+.adminorders-auto-103 { background-color: #dc2626; border-color: #dc2626; flex: 1; }
+.adminorders-auto-104 { background-color: #94a3b8; border-color: #94a3b8; flex: 1; }
+.adminorders-auto-105 { display: flex; gap: 10px; margin-top: 12px; }
+.adminorders-auto-106 { background-color: #f59e0b; border-color: #f59e0b; flex: 1; }
+.adminorders-auto-107 { background-color: #94a3b8; border-color: #94a3b8; flex: 1; }
+.adminorders-auto-108 { margin-top: 12px; }
+.adminorders-auto-109 { width: 100%; background-color: #0ea5e9; }
+.adminorders-auto-110 { width: 100%; background-color: #10b981; }
+.adminorders-auto-111 { text-align: center; padding: 10px; background: #f8fafc; border-radius: 6px; }

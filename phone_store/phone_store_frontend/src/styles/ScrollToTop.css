@@ -1,0 +1,69 @@
+.scroll-to-top {
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+
+  width: 55px;
+  height: 55px;
+
+  border-radius: 50%;
+  border: none;
+  outline: none;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  
+  background: linear-gradient(135deg, #0284c7, #00d9ff);
+  color: white;
+
+  font-size: 22px;
+
+  
+  backdrop-filter: blur(10px);
+
+  
+  box-shadow: 0 8px 25px rgba(0, 217, 255, 0.3);
+
+  
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px) scale(0.9);
+
+  transition: all 0.35s ease;
+
+  z-index: 1000;
+}
+
+
+.scroll-to-top.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+}
+
+
+.scroll-to-top:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 12px 35px rgba(0, 217, 255, 0.4), 0 0 20px rgba(0, 217, 255, 0.2);
+}
+
+
+.scroll-to-top:active {
+  transform: scale(0.95);
+}
+
+
+.scroll-to-top::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0284c7, #00d9ff);
+  filter: blur(15px);
+  opacity: 0.5;
+  z-index: -1;
+}

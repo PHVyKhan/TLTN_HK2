@@ -1,0 +1,105 @@
+
+:root {
+  
+  --primary:        #0284c7;
+  --primary-dark:   #0369a1;
+  --primary-light:  #00d9ff;
+  --primary-bg:     #e0f4ff;
+  --primary-border: #00d9ff;
+
+  
+  --price:          #dc2626;
+  --price-dark:     #b91c1c;
+  --price-bg:       #fee2e2;
+
+  
+  --success:        #10b981;
+  --success-bg:     #ecfdf5;
+  --warning:        #f59e0b;
+  --danger:         #ef4444;
+  --danger-bg:      #fef2f2;
+
+  
+  --text-primary:   #0f172a;
+  --text-secondary: #475569;
+  --text-muted:     #64748b;
+  --text-light:     #94a3b8;
+
+  
+  --bg-page:        #f8fafc;
+  --bg-card:        #ffffff;
+  --bg-soft:        #f1f5f9;
+
+  
+  --border:         #e2e8f0;
+  --border-focus:   #94a3b8;
+
+  
+  --shadow-sm:  0 1px 3px rgba(0,0,0,0.04), 0 1px 2px rgba(0,0,0,0.02);
+  --shadow:     0 4px 12px rgba(0,0,0,0.04), 0 2px 4px rgba(0,0,0,0.02);
+  --shadow-lg:  0 12px 28px rgba(0,0,0,0.05), 0 4px 8px rgba(0,0,0,0.03);
+  --shadow-xl:  0 20px 32px rgba(0,0,0,0.08), 0 8px 12px rgba(0,0,0,0.04);
+
+  
+  --radius-sm:  0.5rem;
+  --radius:     0.875rem;
+  --radius-lg:  1.25rem;
+  --radius-xl:  1.75rem;
+
+  
+  --transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+
+  
+--control-height-xs: 28px;
+--control-height-sm: 32px;
+--control-height:    36px;
+--control-height-lg: 42px;
+
+--btn-padding-x-sm: 10px;
+--btn-padding-x:    12px;
+--btn-padding-x-lg: 16px;
+
+--btn-font-sm: 13px;
+--btn-font:    14px;
+--btn-font-lg: 15px;
+
+}
+
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  background: var(--bg-page);
+  color: var(--text-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+
+.loading-spinner {
+  width: 42px;
+  height: 42px;
+  border: 3px solid var(--border);
+  border-top-color: var(--primary);
+  border-radius: 50%;
+  animation: spin 0.9s linear infinite;
+  margin: 0 auto;
+}
+
+.loading-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
